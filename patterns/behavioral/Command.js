@@ -38,12 +38,15 @@ class AddToCartCommand extends Command {
     execute() {
         // TODO: Implement the execute method.
         // It should call the `addProduct` method of the `cartService`.
+        // Use the product's ID and details to add it to the cart.
+        this.cartService.addProduct(this.product);
     }
 
     undo() {
         // TODO: Implement the undo method.
         // It should call the `removeProduct` method of the `cartService`,
         // using the product's ID.
+        this.cartService.removeProduct(this.product.id);
     }
 }
 
